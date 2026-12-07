@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment variables and AWS credentials
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Raw and original datasets
+data/traffic/
+data/raw/
+data/original/
+
+# Keep dashboard-ready data and metadata
+!data/dashboard_data.csv
+!data/metadata/
+!data/metadata/file_manifest.csv
+
+# Temporary files
+*.log
+.DS_Store
+test/
+
+# Local dashboard backups
+dashboard/app11.py
+dashboard/app_local_backup.py
