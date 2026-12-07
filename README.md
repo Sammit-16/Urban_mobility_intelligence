@@ -1,6 +1,6 @@
 # Urban Mobility Intelligence and Traffic Bottleneck Discovery
 
-[![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-blue?style=for-the-badge)](https://urban-mobility-intelligence-mxoevtqubpfi4kka5jdct7.streamlit.app/)
+[![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-blue?style=for-the-badge)](https://urbanmobilityintelligence-jqk8dru39ujuq29oy2b2nd.streamlit.app/)
 
 A Big Data Engineering project focused on processing Pune traffic datasets and building interactive traffic analytics using Apache Spark, Delta Lake, AWS S3 and Streamlit.
 
@@ -281,7 +281,7 @@ streamlit run dashboard/app.py
 | Private S3 integration | Completed |
 | Streamlit dashboard | Completed |
 | Cloud deployment | Completed |
-| GitHub publication | Published; further documentation improvements ongoing |
+| GitHub publication | Published |
 
 ## 12. Data Interpretation and Limitations
 
